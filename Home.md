@@ -18,6 +18,7 @@ In this wiki, you will find all the necessary documentation to understand the wo
 
 - **[Tech Stack and Tools](https://github.com/programacion-6/ExPenSeTraCkerGroUpSiX/wiki/Tech-Stack--and-Tools)**: Tech Stack and tools used in the project.
 - **[Trello](https://trello.com/b/85HXBmp0/expensetracker6)**: Will be used to manage tasks and track the progress of the project in an organized way.
+- **[Requirements](https://github.com/programacion-6/ExPenSeTraCkerGroUpSiX/wiki/Requirements)**: Project Requirements
 
 ## 4. Diagrams
 - **[High level diagram](https://drive.google.com/file/d/1enNm7219edcle9wz9XEbDpRh8FtICT1G/view?usp=sharing)**: The general diagram of the project
