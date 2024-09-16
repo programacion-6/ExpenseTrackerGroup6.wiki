@@ -1,5 +1,5 @@
 ### Tech Stack:
-1. .NET (C#)
+1. ASP.NET Core (C#)
 2. PostgreSQL
 3. JWT (JSON Web Tokens)
 4. Dapper
