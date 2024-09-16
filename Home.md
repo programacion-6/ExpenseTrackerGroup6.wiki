@@ -16,6 +16,8 @@ Algunas de las principales funcionalidades que ofrece la API incluyen:
 ## 3. Estructura de la Documentación
 En esta wiki encontrarás la documentación necesaria para entender en qué se está trabajando y cuáles son las metodologías de trabajo y tecnologías para desarrollar el proyecto:
 
-- **[Tech Stack](link)**: Tech Stack y Tools que se utilizaran en el proyecto.
+- **[Tech Stack and Tools](https://github.com/programacion-6/ExPenSeTraCkerGroUpSiX/wiki/Tech-Stack--and-Tools)**: Tech Stack y Tools que se utilizaran en el proyecto.
+- **[Trello](https://trello.com/b/85HXBmp0/expensetracker6)**:  Se utilizará para gestionar tareas y seguir el progreso del proyecto de manera organizada.
+
 
 
