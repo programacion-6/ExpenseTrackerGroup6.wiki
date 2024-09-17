@@ -1,7 +1,5 @@
-# Ibn Endpoints definition
-
-## Expense and income Management
-### Expense
+# Expense and income Management
+## Expense
 1. POST `/api/expense`
 - Creates a new expense entry.
 - JSON request body
@@ -32,7 +30,7 @@
 5. DELETE `/api/expense/{id}`
 - Deletes an specific expense by its ID
 
-### Income
+## Income
 1. POST `/api/income`
 - Creates a new income entry.
 - JSON request body
@@ -61,7 +59,7 @@
 5. DELETE `/api/expenses/{id}`
 - Deletes an specific expense by its ID
 
-### Budget
+## Budget
 
 1. POST `/api/buget`
 - Sets a monthly budget
