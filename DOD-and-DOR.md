@@ -14,7 +14,7 @@ Before development begins, a user story must meet the following criteria to be c
 
 ## Definition of Done (DoD)
 
-* A user story is considered "done" when the following criteria have been met:
+A user story is considered "done" when the following criteria have been met:
 
 * The code must be reviewed by at least two team members to ensure quality, catch errors, and promote best practices.
 
