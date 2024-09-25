@@ -12,3 +12,5 @@ A user story is considered "done" when the following criteria have been met:
 - The code must meet the coding standards established by the team.
 - Any bugs or issues found during code review must be resolved before the story is considered complete.
 - Relevant documentation should be updated to reflect changes in the code or functionality, if necessary.
+- Ensure the feature has validations.
+
